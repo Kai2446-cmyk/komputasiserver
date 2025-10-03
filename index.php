@@ -45,7 +45,7 @@ $stmt = $pdo->query("SELECT id, name FROM users");
 <h2>Daftar Pengguna</h2>
 <table>
     <tr>
-        <th>ID</th>
+        <th>Cipok</th>
         <th>Nama</th>
         <th>Aksi</th>
     </tr>
