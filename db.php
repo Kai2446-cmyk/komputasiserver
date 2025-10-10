@@ -1,8 +1,8 @@
 <?php
-$host = 'db';
-$dbname = 'game_todo'; // boleh pakai crud_db jika sudah ada
-$user = 'xarn';
-$pass = 'qweasd123';
+$host = 'db';          // ← pakai NAMA SERVICE: db
+$dbname = 'crud_db';   // ← SAMA persis dgn MYSQL_DATABASE
+$user = 'xarn';        // ← SAMA persis dgn MYSQL_USER
+$pass = 'qweasd123';   // ← SAMA persis dgn MYSQL_PASSWORD
 $charset = 'utf8mb4';
 
 $dsn = "mysql:host=$host;dbname=$dbname;charset=$charset";
@@ -12,5 +12,4 @@ $options = [
   PDO::ATTR_EMULATE_PREPARES => false,
 ];
 
-try { $pdo = new PDO($dsn, $user, $pass, $options); }
-catch (\PDOException $e) { throw new \PDOException($e->getMessage(), (int)$e->getCode()); }
+$pdo = new PDO($dsn, $user, $pass, $options);
